@@ -21,13 +21,13 @@
   "nome": "Francesinha Especial de Frango",
   "desc": "Pão, bife de frango, chouriço, fiambre, queijo, ketchup, mostarda, ovo e molho de francesinha. Com batata.",
   "preco": 10.5,
-  "img": "/og-image.jpg"
+  "img": "/img/og/francesinha-especial-de-frango.jpg"
  },
  "francesinha-especial-de-camarao": {
   "nome": "Francesinha Especial de Camarão",
   "desc": "Pão, bife de vitela, camarão, chouriço, fiambre, queijo, ketchup, mostarda, ovo e molho de francesinha. Com batata.",
   "preco": 15.5,
-  "img": "/og-image.jpg"
+  "img": "/img/og/francesinha-especial-de-camarao.jpg"
  },
  "francesinha-na-chapa": {
   "nome": "Francesinha na Chapa",
@@ -75,7 +75,7 @@
   "nome": "Panado em Prato",
   "desc": "Panado de porco, fiambre, queijo e ovo. Com batata.",
   "preco": 10,
-  "img": "/og-image.jpg"
+  "img": "/img/og/panado-em-prato.jpg"
  },
  "cachorro-em-pao": {
   "nome": "Cachorro em Pão",
@@ -117,7 +117,7 @@
   "nome": "Prego em Baguete c/ Ovo",
   "desc": "Baguete, bife de vitela, fiambre, queijo e ovo.",
   "preco": 9.5,
-  "img": "/og-image.jpg"
+  "img": "/img/og/prego-em-baguete-c-ovo.jpg"
  },
  "baguete-de-atum": {
   "nome": "Baguete de Atum",
@@ -189,7 +189,7 @@
   "nome": "Salada Mista",
   "desc": "Alface, tomate, cenoura, milho, fiambre e queijo. Molho à escolha: iogurte ou azeite e vinagre.",
   "preco": 7,
-  "img": "/og-image.jpg"
+  "img": "/img/og/salada-mista.jpg"
  },
  "salada-de-atum": {
   "nome": "Salada de Atum",
@@ -201,7 +201,7 @@
   "nome": "Bife de Frango c/ Salada e Batata",
   "desc": "Bife de frango, alface, tomate, fiambre, queijo, cenoura e milho. Com batata. Molho à escolha: iogurte ou azeite e vinagre.",
   "preco": 9.25,
-  "img": "/og-image.jpg"
+  "img": "/img/og/bife-de-frango-c-salada-e-batata.jpg"
  },
  "picadinho-de-vitela": {
   "nome": "Picadinho de Vitela",
@@ -243,7 +243,7 @@
   "nome": "Bolinhos de Bacalhau",
   "desc": "6 bolinhos de bacalhau.",
   "preco": 4.8,
-  "img": "/og-image.jpg"
+  "img": "/img/og/bolinhos-de-bacalhau.jpg"
  },
  "mini-prego-de-vitela-com-ovo": {
   "nome": "Mini Prego de Vitela com Ovo",
@@ -315,6 +315,84 @@
   "nome": "Natas do Céu",
   "desc": "Sobremesa cremosa com bolacha.",
   "preco": 2.5,
+  "img": "/og-image.jpg"
+ },
+ "mini-super-bock": {
+  "nome": "Mini Super Bock",
+  "desc": "Cerveja.",
+  "preco": 1.2,
+  "img": "/og-image.jpg"
+ },
+ "super-bock": {
+  "nome": "Super Bock",
+  "desc": "Cerveja.",
+  "preco": 1.5,
+  "img": "/og-image.jpg"
+ },
+ "heineken": {
+  "nome": "Heineken",
+  "desc": "Cerveja.",
+  "preco": 1.5,
+  "img": "/og-image.jpg"
+ },
+ "sagres-bohemia": {
+  "nome": "Sagres Bohemia",
+  "desc": "Cerveja.",
+  "preco": 2.2,
+  "img": "/og-image.jpg"
+ },
+ "grimbergen": {
+  "nome": "Grimbergen",
+  "desc": "Cerveja de abadia belga.",
+  "preco": 5,
+  "img": "/og-image.jpg"
+ },
+ "erdinger": {
+  "nome": "Erdinger",
+  "desc": "Cerveja de trigo alemã.",
+  "preco": 5,
+  "img": "/og-image.jpg"
+ },
+ "3-monts": {
+  "nome": "3 Monts",
+  "desc": "Cerveja francesa da Flandres.",
+  "preco": 10,
+  "img": "/og-image.jpg"
+ },
+ "chimay": {
+  "nome": "Chimay",
+  "desc": "Cerveja trapista belga.",
+  "preco": 17.5,
+  "img": "/og-image.jpg"
+ },
+ "calheiros-cruz-tinto": {
+  "nome": "Calheiros Cruz Tinto",
+  "desc": "Vinho tinto maduro do Douro.",
+  "preco": 10,
+  "img": "/og-image.jpg"
+ },
+ "planalto-branco": {
+  "nome": "Planalto Branco",
+  "desc": "Vinho branco maduro do Douro.",
+  "preco": 10,
+  "img": "/og-image.jpg"
+ },
+ "vento-z-vinho-verde": {
+  "nome": "Vento'z Vinho Verde",
+  "desc": "Vinho verde branco.",
+  "preco": 12.5,
+  "img": "/og-image.jpg"
+ },
+ "terras-do-demo": {
+  "nome": "Terras do Demo",
+  "desc": "Vinho da região Távora-Varosa.",
+  "preco": 17,
+  "img": "/og-image.jpg"
+ },
+ "espumante-murganheira": {
+  "nome": "Espumante Murganheira",
+  "desc": "Vinho espumante da região Távora-Varosa.",
+  "preco": 22.5,
   "img": "/og-image.jpg"
  }
 }
